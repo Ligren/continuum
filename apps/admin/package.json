@@ -1,0 +1,38 @@
+{
+  "name": "@continuum/admin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@continuum/api": "workspace:*",
+    "@continuum/db": "workspace:*",
+    "@continuum/shared": "workspace:*",
+    "@tanstack/react-query": "^5.95.2",
+    "@trpc/client": "^11.15.1",
+    "@trpc/server": "^11.15.1",
+    "@trpc/tanstack-react-query": "^11.15.1",
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.40.1",
+    "next": "^15.3.0",
+    "next-auth": "5.0.0-beta.30",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "superjson": "^2.2.6"
+  },
+  "devDependencies": {
+    "@continuum/tsconfig": "workspace:*",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/bcryptjs": "^3.0.0",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2"
+  }
+}
