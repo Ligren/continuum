@@ -1,0 +1,28 @@
+{
+  "name": "@continuum/mcp-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "continuum-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@continuum/db": "workspace:*",
+    "@continuum/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.40.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@continuum/tsconfig": "workspace:*",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.2"
+  }
+}

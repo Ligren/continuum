@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "continuum-logistics": {
+      "command": "node",
+      "args": ["path/to/packages/mcp-server/dist/index.js"],
+      "env": {
+        "DATABASE_URL": "postgresql://user:password@ep-xxx.us-east-2.aws.neon.tech/neondb?sslmode=require"
+      }
+    }
+  }
+}
